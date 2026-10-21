@@ -179,3 +179,16 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+# Tennis Machine Learning Project
+
+# Original and processed tennis datasets
+data/raw/
+data/processed/
+
+# Trained machine learning models
+models/
+
+# Generated experiment results
+results/

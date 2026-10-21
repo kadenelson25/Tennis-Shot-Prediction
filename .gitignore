@@ -192,9 +192,4 @@ models/
 
 # Generated experiment results
 results/
-
-# Tennis Machine Learning Project
-data/raw/
-data/processed/
-models/
 results/
